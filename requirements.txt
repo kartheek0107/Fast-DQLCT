@@ -1,0 +1,8 @@
+# Plotting, statistics, PDF verification and DWT reference checks.
+# The dtcwt reference package is installed separately (see REPRODUCING.md).
+numpy==2.4.3
+scipy==1.18.1
+matplotlib==3.10.8
+PyWavelets==1.9.0
+PyMuPDF==1.27.2.2
+six==1.17.0
